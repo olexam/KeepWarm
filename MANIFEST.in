@@ -1,0 +1,4 @@
+include README.md
+recursive-include octoprint_KeepWarm/templates *
+recursive-include octoprint_KeepWarm/translations *
+recursive-include octoprint_KeepWarm/static *
